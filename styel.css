@@ -1,0 +1,162 @@
+*{
+    padding: 0;
+    /* remove inner space of all elements */
+    margin: 0;
+    /* remove outer space of all elements */
+    font-family:habibi ;
+    transition: all 0.2s;
+      /* for smoother effect  */
+    box-sizing: border-box;
+    /* for smoother layout */
+  
+}
+html{
+    font-size: 62.5%;
+    /* 1 rem=10px will calculated */
+}
+body{
+    overflow: hidden;
+    /* if content is bigger it will be hidden  */
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:#9fffcb;
+    width:100%;
+    height: 6rem;
+    position: fixed;
+    top:0;
+    left:0;
+    padding: 2rem;  
+}
+.logo{
+    font-size: 1.8rem;
+    color: #004e64;
+}
+@font-face{
+    font-family:'habibi';
+    src:url(e:/Tanvir/Documents/almalik/Almalik.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+nav{
+    width:70rem;
+  
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style-type: none;
+    font-size: 2.5rem;
+    /* background-color: red; */
+}
+nav ul li{
+    /* background-color: red; */
+    padding: 0.5rem 2rem;
+    font-family: fantasy;
+}
+nav ul li:hover{
+    background-color: #7ae582;
+    padding: 0.5rem 2rem;
+    border-radius: 1rem;
+}
+.icon{
+     cursor: pointer;
+     display: none;
+
+}
+.icon i{
+    color: black;
+    font-size: 3rem;
+}
+/* making responsive  */
+@media(max-width:768px){
+  .icon{
+    display: block;
+    cursor: pointer;
+  }
+  /* font size will be resize after */
+  nav{
+    display: none;
+  }
+  .logo{
+    font-size: 1.5rem;
+  }
+}
+/* sesction css  */
+section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    width: 100vw;
+    background: #00a5cf;
+    background-position: bottom;
+    background-size: 100% 10rem;
+}
+.content{
+    /* background-color: rebeccapurple; */
+    padding:3rem;
+     text-align: justify;  
+}
+.sum-icon{
+    /* color: #004e64; */
+    margin:1rem;
+    font-size: 2rem;
+}
+.content h1{
+    margin:1rem;
+    font-size: 4rem;
+    color:#004e64;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.content h1 span{
+    color:#7ae582;
+     font-family: habibi;
+}
+.content p{
+    font-size: 2rem;
+}
+.content button{
+    /* width:8rem */
+    width:15vh;
+    height:3rem;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: medium;
+    font-family: fantasy;
+    background-color: #7ae582;
+    border-radius: 0.5rem;
+    margin: 3rem;
+}
+.content button:hover{
+    background-color: #25a18e;
+    color:white;
+}
+ .img img{
+    width: 60vw;
+    height: 80vh;
+}
+@media(max-width:600px){
+    html{
+        font-size:45%;
+    }
+    section{
+        flex-flow: column;
+        justify-content: center;     
+    }
+    .img{
+        margin-top: -4rem;
+    }
+    .img img{
+        width:70vw;
+        height:28vh;
+    }
+    .content{
+        text-align: center;
+        margin-top: 3rem;
+    }   
+}
